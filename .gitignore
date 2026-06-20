@@ -1,0 +1,5 @@
+node_modules/
+.venv/
+*.pkl
+.env
+plain_modules/*/node_modules/

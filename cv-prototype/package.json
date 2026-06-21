@@ -1,0 +1,18 @@
+{
+  "name": "cv-prototype",
+  "version": "1.0.0",
+  "description": "CLIP image embedding similarity proof-of-concept — standalone, no backend",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^3.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

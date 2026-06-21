@@ -1,0 +1,197 @@
+[
+  {
+    "id": "SUP-001",
+    "name": "Zhejiang Silk & Cotton Mills",
+    "photo_path": "/fabric-photos/silk-cotton-twill.jpg",
+    "country": "China",
+    "fibers": ["silk", "cotton"],
+    "blend_ratios": [
+      { "silk": 40, "cotton": 60 },
+      { "silk": 50, "cotton": 50 },
+      { "silk": 30, "cotton": 70 }
+    ],
+    "gsm_range": { "min": 180, "max": 260 },
+    "price_per_meter_usd": { "min": 3.80, "max": 5.50 },
+    "moq_meters": 80,
+    "lead_time_weeks": 6,
+    "colors_available": ["natural", "white", "ivory", "black", "navy", "custom dyeing"],
+    "certifications": [
+      { "name": "OEKO-TEX Standard 100", "expires": "2026-09-01" },
+      { "name": "GOTS", "expires": "2025-11-30" }
+    ],
+    "dye_lot_caveat": "Dye lots vary ±5% in shade across batches; re-order within same season recommended.",
+    "notes": "Strong on mid-weight silk-cotton; good for shirting and light suiting. GOTS cert expires Nov 2025 — renewal pending.",
+    "sample_available": true,
+    "sample_lead_time_days": 10
+  },
+  {
+    "id": "SUP-002",
+    "name": "Coimbatore Textile Exports",
+    "photo_path": "/fabric-photos/cotton-linen.jpg",
+    "country": "India",
+    "fibers": ["cotton", "linen"],
+    "blend_ratios": [
+      { "cotton": 100 },
+      { "cotton": 70, "linen": 30 },
+      { "cotton": 55, "linen": 45 }
+    ],
+    "gsm_range": { "min": 120, "max": 220 },
+    "price_per_meter_usd": { "min": 1.90, "max": 4.20 },
+    "moq_meters": 200,
+    "lead_time_weeks": 8,
+    "colors_available": ["white", "ecru", "grey", "black", "custom"],
+    "certifications": [
+      { "name": "OEKO-TEX Standard 100", "expires": "2026-12-15" },
+      { "name": "BCI (Better Cotton Initiative)", "expires": "2026-06-01" }
+    ],
+    "dye_lot_caveat": null,
+    "notes": "Reliable for plain and printed cotton basics. MOQ of 200m may be high for small production runs.",
+    "sample_available": true,
+    "sample_lead_time_days": 14
+  },
+  {
+    "id": "SUP-003",
+    "name": "Hangzhou SilkWorld Co.",
+    "photo_path": "/fabric-photos/pure-silk-charmeuse.jpg",
+    "country": "China",
+    "fibers": ["silk"],
+    "blend_ratios": [
+      { "silk": 100 }
+    ],
+    "gsm_range": { "min": 60, "max": 140 },
+    "price_per_meter_usd": { "min": 8.00, "max": 22.00 },
+    "moq_meters": 50,
+    "lead_time_weeks": 4,
+    "colors_available": ["white", "ivory", "black", "blush", "gold", "custom dyeing"],
+    "certifications": [
+      { "name": "OEKO-TEX Standard 100", "expires": "2027-03-10" }
+    ],
+    "dye_lot_caveat": "Hand-dyed lots: shade variation up to 8% between rolls.",
+    "notes": "Pure silk only — no blends. Lightweight charmeuse and crepe de chine. Does not carry GSM range needed for suiting or heavier blends.",
+    "sample_available": true,
+    "sample_lead_time_days": 7
+  },
+  {
+    "id": "SUP-004",
+    "name": "Biella Heritage Fabrics",
+    "photo_path": "/fabric-photos/wool-silk-suiting.jpg",
+    "country": "Italy",
+    "fibers": ["wool", "silk", "cashmere"],
+    "blend_ratios": [
+      { "wool": 80, "silk": 20 },
+      { "wool": 90, "cashmere": 10 },
+      { "wool": 70, "silk": 20, "cashmere": 10 }
+    ],
+    "gsm_range": { "min": 200, "max": 380 },
+    "price_per_meter_usd": { "min": 18.00, "max": 65.00 },
+    "moq_meters": 30,
+    "lead_time_weeks": 10,
+    "colors_available": ["charcoal", "navy", "camel", "ivory", "custom milling"],
+    "certifications": [
+      { "name": "OEKO-TEX Standard 100", "expires": "2026-08-20" },
+      { "name": "Woolmark", "expires": "2027-01-01" }
+    ],
+    "dye_lot_caveat": null,
+    "notes": "Premium suiting fabrics. Price well above $5/m budget range. Best for luxury tailoring.",
+    "sample_available": true,
+    "sample_lead_time_days": 21
+  },
+  {
+    "id": "SUP-005",
+    "name": "Suzhou BlendTex",
+    "photo_path": "/fabric-photos/silk-cotton-twill.jpg",
+    "country": "China",
+    "fibers": ["silk", "cotton", "polyester"],
+    "blend_ratios": [
+      { "silk": 35, "cotton": 55, "polyester": 10 },
+      { "silk": 45, "cotton": 45, "polyester": 10 },
+      { "silk": 20, "cotton": 60, "polyester": 20 }
+    ],
+    "gsm_range": { "min": 190, "max": 280 },
+    "price_per_meter_usd": { "min": 3.20, "max": 4.80 },
+    "moq_meters": 60,
+    "lead_time_weeks": 5,
+    "colors_available": ["white", "black", "navy", "burgundy", "olive", "custom"],
+    "certifications": [
+      { "name": "OEKO-TEX Standard 100", "expires": "2026-05-15" }
+    ],
+    "dye_lot_caveat": "Polyester component may cause slight sheen variation lot-to-lot.",
+    "notes": "Silk-cotton blends with a synthetic touch for durability. OEKO-TEX cert expired May 2026. Competitive price but includes polyester — not a pure silk-cotton blend.",
+    "sample_available": false,
+    "sample_lead_time_days": null
+  },
+  {
+    "id": "SUP-006",
+    "name": "Tirupur Fabric House",
+    "photo_path": "/fabric-photos/cotton-linen.jpg",
+    "country": "India",
+    "fibers": ["cotton", "modal", "bamboo"],
+    "blend_ratios": [
+      { "cotton": 100 },
+      { "cotton": 60, "modal": 40 },
+      { "bamboo": 70, "cotton": 30 }
+    ],
+    "gsm_range": { "min": 140, "max": 240 },
+    "price_per_meter_usd": { "min": 2.10, "max": 3.80 },
+    "moq_meters": 150,
+    "lead_time_weeks": 7,
+    "colors_available": ["white", "ecru", "heather grey", "custom"],
+    "certifications": [
+      { "name": "GOTS", "expires": "2026-11-01" },
+      { "name": "OEKO-TEX Standard 100", "expires": "2026-10-20" }
+    ],
+    "dye_lot_caveat": null,
+    "notes": "No silk content. Specialises in jersey and woven cotton/bamboo blends — not a match for silk-cotton wovens.",
+    "sample_available": true,
+    "sample_lead_time_days": 12
+  },
+  {
+    "id": "SUP-007",
+    "name": "Nanjing SilkCotton Ltd.",
+    "photo_path": "/fabric-photos/silk-cotton-twill.jpg",
+    "country": "China",
+    "fibers": ["silk", "cotton"],
+    "blend_ratios": [
+      { "silk": 30, "cotton": 70 },
+      { "silk": 40, "cotton": 60 },
+      { "silk": 50, "cotton": 50 },
+      { "silk": 60, "cotton": 40 }
+    ],
+    "gsm_range": { "min": 200, "max": 250 },
+    "price_per_meter_usd": { "min": 4.20, "max": 4.90 },
+    "moq_meters": 90,
+    "lead_time_weeks": 6,
+    "colors_available": ["white", "ivory", "blush", "sage", "black", "custom dyeing"],
+    "certifications": [
+      { "name": "OEKO-TEX Standard 100", "expires": "2027-02-28" }
+    ],
+    "dye_lot_caveat": "Standard dye lots; variation within ±3%. Request matching lot numbers for large orders.",
+    "notes": "Best overall match for silk-cotton blend at 200–250 GSM. MOQ is 90m — slightly above 100m threshold but negotiable for first orders. No GOTS certification.",
+    "sample_available": true,
+    "sample_lead_time_days": 8
+  },
+  {
+    "id": "SUP-008",
+    "name": "Wuxi Eastern Weave",
+    "photo_path": "/fabric-photos/silk-cotton-twill.jpg",
+    "country": "China",
+    "fibers": ["silk", "cotton", "linen"],
+    "blend_ratios": [
+      { "silk": 25, "cotton": 50, "linen": 25 },
+      { "silk": 40, "cotton": 60 },
+      { "cotton": 55, "linen": 45 }
+    ],
+    "gsm_range": { "min": 160, "max": 300 },
+    "price_per_meter_usd": { "min": 3.50, "max": 6.80 },
+    "moq_meters": 100,
+    "lead_time_weeks": 7,
+    "colors_available": ["natural", "white", "stone", "terracotta", "custom"],
+    "certifications": [
+      { "name": "OEKO-TEX Standard 100", "expires": "2026-07-15" }
+    ],
+    "dye_lot_caveat": "Linen-containing lots show natural variation in texture; not a defect.",
+    "notes": "Offers pure silk-cotton at 40/60 ratio within 200–250 GSM at competitive price. MOQ exactly 100m. Broader range includes linen blends.",
+    "sample_available": true,
+    "sample_lead_time_days": 9
+  }
+]

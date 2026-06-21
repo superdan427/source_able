@@ -1,0 +1,70 @@
+:root {
+  --muslin: #F2EDE4;
+  --ink: #1B2A35;
+  --vermillion: #BE3D26;
+  --ochre: #B8924A;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--muslin);
+  color: var(--ink);
+  font-family: 'IBM Plex Sans', sans-serif;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+h1, h2, h3, .serif-header {
+  font-family: 'Fraunces', serif;
+}
+
+.mono-value {
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 500;
+  color: var(--ochre);
+}
+
+#root {
+  height: 100%;
+}
+
+.message-item {
+  display: flex;
+  flex-direction: column;
+  max-width: 90%;
+}
+
+.user-align {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+.assistant-align {
+  align-self: flex-start;
+  align-items: flex-start;
+}
+
+.message-label {
+  font-weight: 600;
+  font-size: 0.7rem;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.7;
+}
+
+.message-bubble {
+  padding: 4px 0;
+}
+
+.user-bubble {
+  background-color: rgba(27, 42, 53, 0.05);
+  padding: 12px;
+  border: 1px solid rgba(27, 42, 53, 0.1);
+}

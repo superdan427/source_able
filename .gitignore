@@ -3,3 +3,13 @@ node_modules/
 *.pkl
 .env
 plain_modules/*/node_modules/
+
+# Vendored tool — not project code (also contains its own nested .git)
+plain2code_client/
+
+# Codeplain render log
+codeplain.log
+
+# Nested git repos inside vendored modules
+plain_modules/*/.git/
+__pycache__/

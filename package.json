@@ -1,0 +1,10 @@
+{
+  "name": "source-able",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix dist",
+    "start": "npm run dev --prefix dist",
+    "build": "npm run build --prefix dist",
+    "preview": "npm run preview --prefix dist"
+  }
+}

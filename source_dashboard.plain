@@ -1,0 +1,77 @@
+---
+description: 'Source Dashboard — mobile-first chat UI for supplier sourcing'
+import:
+  - typescript-react-app-template
+---
+
+***definitions***
+
+- :ChatDashboard: is the root screen of :App:.
+- :MessageThread: is the scrollable list of messages exchanged between the user and the assistant.
+- :UserMessage: is a message sent by the human user.
+- :AssistantMessage: is a response produced by the assistant.
+- :MessageInput: is the text field where the user composes a message before sending.
+- :SendButton: is the button that submits the composed message.
+- :ImageUploadButton: is the button that opens a native file picker so the user can attach a photo.
+- :AttachmentPreview: is the thumbnail shown above :MessageInput: after the user selects an image.
+- :ResultsPanel: is the structured-data display rendered inside an :AssistantMessage: when the response payload contains supplier comparison data.
+- :SupplierRow: is one row inside :ResultsPanel:, representing a single supplier.
+- :FlaggedGap: is a data field inside a :SupplierRow: that has been identified as a risk or missing value.
+- :MockResponder: is a placeholder module that returns hard-coded :AssistantMessage: payloads, including at least one payload that contains structured supplier comparison data for :ResultsPanel:.
+
+***implementation reqs***
+
+- Apply the following colour palette universally across :App:. Background surfaces must use #F2EDE4 (muslin). Primary text and foreground surfaces must use #1B2A35 (ink). The accent colour #BE3D26 (vermillion) must be used exclusively and sparingly on :SendButton: and :FlaggedGap: indicators — nowhere else. Numeric-emphasis values (unit price, GSM, MOQ, lead time) must be rendered in #B8924A (ochre). Any warm-cream-and-terracotta palette, near-black-with-neon-accent palette, or generic rounded-card-with-drop-shadow component style is explicitly prohibited.
+
+- Apply the following typeface stack universally across :App:. The application name and all section headers must be set in Fraunces (serif display). Conversation text, body copy, and UI labels must be set in IBM Plex Sans. All numeric specification values (unit price, GSM, MOQ, lead time) must be set in IBM Plex Mono to maximise scannability when comparing suppliers.
+
+- Render each :SupplierRow: inside :ResultsPanel: as a "swing ticket" card. The card must visually reference a physical fabric-bolt tag: a small punch-hole-and-string graphic must appear in one corner of the card. The card must not use a generic rounded-rectangle with a soft drop shadow; the shape and texture must be distinct from standard UI card patterns.
+
+- Render each :FlaggedGap: as an angled, stamp-style mark in vermillion (#BE3D26) — for example, a rotated rectangle or parallelogram containing the flag text, evoking an ink-stamped label. A standard warning icon (triangle, exclamation badge, or similar) must not be used.
+
+***functional specs***
+
+- Render :ChatDashboard: as the entry point of :App:, optimised for mobile viewport widths (≤ 480 px) with a single-column, full-height layout. The top area should be reserved for :MessageThread: and the bottom edge should be pinned to a fixed input bar containing :MessageInput:, :ImageUploadButton:, and :SendButton:.
+
+  ***acceptance tests***
+
+  - :App: should mount and render :ChatDashboard: at the root route without throwing any errors.
+  - :ChatDashboard: should fill the full viewport height on a 375 × 812 mobile viewport.
+  - The input bar containing :MessageInput:, :ImageUploadButton:, and :SendButton: should remain anchored to the bottom of :ChatDashboard: when :MessageThread: scrolls.
+
+- Render :MessageThread: as a vertically scrollable container that displays :UserMessage: and :AssistantMessage: items in chronological order. Whenever a new message is appended, :MessageThread: should automatically scroll to reveal the latest message. :UserMessage: and :AssistantMessage: items should be visually distinguished from one another (e.g. differing bubble alignment, background colour, or label).
+
+  ***acceptance tests***
+
+  - :MessageThread: should display messages in the order they were added.
+  - After a new message is appended, :MessageThread: should scroll so the new message is fully visible without manual interaction.
+  - :UserMessage: bubbles and :AssistantMessage: bubbles should differ in appearance so the sender is immediately clear.
+
+- Implement the send interaction: when the user submits via :SendButton: or the Enter key, :App: should append a :UserMessage: to :MessageThread: with the composed text, clear :MessageInput:, then call :MockResponder: and append the returned :AssistantMessage: to :MessageThread:. :SendButton: should be disabled while :MessageInput: is empty.
+
+  ***acceptance tests***
+
+  - Typing text into :MessageInput: and activating :SendButton: should append a :UserMessage: containing that exact text to :MessageThread:.
+  - :MessageInput: should be empty immediately after the message is submitted.
+  - Pressing the Enter key inside :MessageInput: should trigger the same send action as clicking :SendButton:.
+  - :SendButton: should be visually disabled and non-interactive when :MessageInput: contains no text.
+  - :MockResponder: should return an :AssistantMessage: that is appended to :MessageThread: within 1 500 ms of the :UserMessage: being added.
+
+- Implement :ImageUploadButton: in the fixed input bar. Clicking it should open a native file picker restricted to image MIME types. Once an image is selected, :AttachmentPreview: should appear above :MessageInput: showing a thumbnail of the chosen image. When the user sends the message, the image filename should be included as metadata in the :UserMessage: shown in :MessageThread:, and :AttachmentPreview: should be dismissed.
+
+  ***acceptance tests***
+
+  - Clicking :ImageUploadButton: should trigger a file-picker input element with an accept attribute limited to image/* MIME types.
+  - After an image file is selected, :AttachmentPreview: should be visible in :ChatDashboard: and display a recognisable thumbnail.
+  - Submitting a message while an image is attached should include the image filename in the :UserMessage: rendered in :MessageThread:.
+  - :AttachmentPreview: should no longer be visible after the message containing the attachment is sent.
+
+- Render :ResultsPanel: inside :AssistantMessage: when the response payload from :MockResponder: contains a structured supplier comparison object. :ResultsPanel: should display one :SupplierRow: for each supplier entry. Each :SupplierRow: must show: supplier name, unit price, MOQ (minimum order quantity), lead time, and any :FlaggedGap: values. :FlaggedGap: fields must be visually distinguished from normal fields (e.g. amber or red badge/icon). When the :AssistantMessage: payload contains plain text only, the message should render as text with no :ResultsPanel:.
+
+  ***acceptance tests***
+
+  - :ResultsPanel: should render one :SupplierRow: for every supplier entry in the structured payload.
+  - Each :SupplierRow: should display all four data fields: supplier name, unit price, MOQ, and lead time.
+  - :FlaggedGap: fields should carry a distinct visual indicator (colour, badge, or icon) that differentiates them from unflagged fields.
+  - An :AssistantMessage: whose payload contains plain text only must not render :ResultsPanel:.
+  - :MockResponder: must include at least one canned response payload with structured supplier comparison data so that :ResultsPanel: is rendered and verifiable during development without connecting to the real reasoning pipeline.

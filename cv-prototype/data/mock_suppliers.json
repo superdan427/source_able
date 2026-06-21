@@ -1,0 +1,2600 @@
+[
+{
+"supplier_id": "GZ-001",
+"company_name": "Yuexiu Silk & Cotton Textile Co.",
+"company_name_zh": "粤秀丝棉纺织有限公司",
+"location": {
+"city": "Guangzhou",
+"province": "Guangdong",
+"country": "China"
+},
+"fabric_name": "Heavy Silk-Cotton Twill",
+"fabric_name_zh": "重磅丝棉斜纹布",
+"composition": [
+{
+"fiber": "silk",
+"percentage": 70
+},
+{
+"fiber": "cotton",
+"percentage": 30
+}
+],
+"construction": "twill",
+"weight_gsm": 230,
+"width_cm": 140,
+"colors_available": [
+{
+"name": "imperial yellow",
+"in_stock": true,
+"moq_meters": 50
+},
+{
+"name": "vermillion red",
+"in_stock": true,
+"moq_meters": 50
+},
+{
+"name": "ink black",
+"in_stock": true,
+"moq_meters": 80
+},
+{
+"name": "royal blue",
+"in_stock": false,
+"moq_meters": 150,
+"note": "dye lot run required"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Guangzhou",
+"price_breaks": [
+{
+"min_meters": 50,
+"price_per_meter": 4.8
+},
+{
+"min_meters": 200,
+"price_per_meter": 4.1
+},
+{
+"min_meters": 500,
+"price_per_meter": 3.55
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 10,
+"made_to_order_colors": 28
+},
+"sustainability": {
+"certifications": [
+{
+"name": "OEKO-TEX Standard 100",
+"cert_number": "SH034521",
+"expiry": "2026-11-02"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 2.1,
+"weft": 1.6
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 2
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 18,
+"lead_time_days": 6
+},
+"last_updated": "2026-05-29",
+"responsiveness": "fast, replies same day in Mandarin"
+},
+{
+"supplier_id": "HZ-002",
+"company_name": "Xihu Silk-Cotton Weaving Co.",
+"company_name_zh": "西湖丝棉织造有限公司",
+"location": {
+"city": "Hangzhou",
+"province": "Zhejiang",
+"country": "China"
+},
+"fabric_name": "Silk-Cotton Soft Satin",
+"fabric_name_zh": "丝棉柔光缎",
+"composition": [
+{
+"fiber": "silk",
+"percentage": 60
+},
+{
+"fiber": "cotton",
+"percentage": 40
+}
+],
+"construction": "satin",
+"weight_gsm": 145,
+"width_cm": 138,
+"colors_available": [
+{
+"name": "warm ivory",
+"in_stock": true,
+"moq_meters": 60
+},
+{
+"name": "tea green",
+"in_stock": true,
+"moq_meters": 60
+},
+{
+"name": "lotus pink",
+"in_stock": false,
+"moq_meters": 180,
+"note": "made to order"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Shanghai",
+"price_breaks": [
+{
+"min_meters": 60,
+"price_per_meter": 5.6
+},
+{
+"min_meters": 300,
+"price_per_meter": 4.85
+},
+{
+"min_meters": 800,
+"price_per_meter": 4.25
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 9,
+"made_to_order_colors": 25
+},
+"sustainability": {
+"certifications": [
+{
+"name": "OEKO-TEX Standard 100",
+"cert_number": "HZ771904",
+"expiry": "2027-03-18"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 1.8,
+"weft": 1.4
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 1
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 20,
+"lead_time_days": 5
+},
+"last_updated": "2026-06-03",
+"responsiveness": "medium, usually replies within two working days"
+},
+{
+"supplier_id": "SZ-003",
+"company_name": "Suzhou Yunhe Silk Textile Ltd.",
+"company_name_zh": "苏州云河丝绸纺织有限公司",
+"location": {
+"city": "Suzhou",
+"province": "Jiangsu",
+"country": "China"
+},
+"fabric_name": "Matte Silk-Cotton Satin",
+"fabric_name_zh": "哑光丝棉缎",
+"composition": [
+{
+"fiber": "silk",
+"percentage": 55
+},
+{
+"fiber": "cotton",
+"percentage": 45
+}
+],
+"construction": "satin",
+"weight_gsm": 165,
+"width_cm": 140,
+"colors_available": [
+{
+"name": "porcelain white",
+"in_stock": true,
+"moq_meters": 80
+},
+{
+"name": "cinnabar",
+"in_stock": true,
+"moq_meters": 80
+},
+{
+"name": "smoke grey",
+"in_stock": true,
+"moq_meters": 100
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Shanghai",
+"price_breaks": [
+{
+"min_meters": 80,
+"price_per_meter": 4.95
+},
+{
+"min_meters": 250,
+"price_per_meter": 4.35
+},
+{
+"min_meters": 600,
+"price_per_meter": 3.9
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 12,
+"made_to_order_colors": 30
+},
+"sustainability": {
+"certifications": [
+{
+"name": "BCI",
+"cert_number": "BCI-CN-44219",
+"expiry": "2026-12-09"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 2.4,
+"weft": 1.9
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 1
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 16,
+"lead_time_days": 7
+},
+"last_updated": "2026-05-21",
+"responsiveness": "fast, technical questions answered clearly in Mandarin"
+},
+{
+"supplier_id": "GZ-004",
+"company_name": "Panyu Heritage Cloth Mill",
+"company_name_zh": "番禺承古布业有限公司",
+"location": {
+"city": "Guangzhou",
+"province": "Guangdong",
+"country": "China"
+},
+"fabric_name": "Compact Silk-Cotton Twill",
+"fabric_name_zh": "紧密丝棉斜纹布",
+"composition": [
+{
+"fiber": "silk",
+"percentage": 50
+},
+{
+"fiber": "cotton",
+"percentage": 50
+}
+],
+"construction": "twill",
+"weight_gsm": 210,
+"width_cm": 145,
+"colors_available": [
+{
+"name": "jade green",
+"in_stock": true,
+"moq_meters": 100
+},
+{
+"name": "deep brown",
+"in_stock": true,
+"moq_meters": 100
+},
+{
+"name": "rice beige",
+"in_stock": false,
+"moq_meters": 200,
+"note": "piece dye only"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Guangzhou",
+"price_breaks": [
+{
+"min_meters": 100,
+"price_per_meter": 3.95
+},
+{
+"min_meters": 300,
+"price_per_meter": 3.45
+},
+{
+"min_meters": 800,
+"price_per_meter": 3.1
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 8,
+"made_to_order_colors": 24
+},
+"sustainability": {
+"certifications": [
+{
+"name": "OEKO-TEX Standard 100",
+"cert_number": "GZ908433",
+"expiry": "2025-12-15"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 2.6,
+"weft": 2.2
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 1
+},
+"colorfastness_rating": 3.5
+},
+"samples": {
+"available": true,
+"cost_usd": 12,
+"lead_time_days": 5
+},
+"last_updated": "2026-04-30",
+"responsiveness": "medium, sales team replies faster than technical team"
+},
+{
+"supplier_id": "HZ-005",
+"company_name": "Linping Silk Blend Development Co.",
+"company_name_zh": "临平丝混纺开发有限公司",
+"location": {
+"city": "Hangzhou",
+"province": "Zhejiang",
+"country": "China"
+},
+"fabric_name": "Washed Silk-Cotton Twill",
+"fabric_name_zh": "水洗丝棉斜纹布",
+"composition": [
+{
+"fiber": "silk",
+"percentage": 45
+},
+{
+"fiber": "cotton",
+"percentage": 55
+}
+],
+"construction": "twill",
+"weight_gsm": 185,
+"width_cm": 138,
+"colors_available": [
+{
+"name": "ink navy",
+"in_stock": true,
+"moq_meters": 120
+},
+{
+"name": "bamboo ash",
+"in_stock": true,
+"moq_meters": 120
+},
+{
+"name": "clay red",
+"in_stock": false,
+"moq_meters": 250,
+"note": "garment wash shade confirmation required"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Ningbo",
+"price_breaks": [
+{
+"min_meters": 120,
+"price_per_meter": 3.75
+},
+{
+"min_meters": 400,
+"price_per_meter": 3.25
+},
+{
+"min_meters": 1000,
+"price_per_meter": 2.9
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 11,
+"made_to_order_colors": 32
+},
+"sustainability": {
+"certifications": [
+{
+"name": "BCI",
+"cert_number": "BCI-ZJ-78122",
+"expiry": "2027-01-22"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 3.1,
+"weft": 2.6
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 2
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 14,
+"lead_time_days": 6
+},
+"last_updated": "2026-06-08",
+"responsiveness": "fast, sends lab dips within one week"
+},
+{
+"supplier_id": "SZ-006",
+"company_name": "Wujiang Silk Cotton Finishing Mill",
+"company_name_zh": "吴江丝棉后整理有限公司",
+"location": {
+"city": "Suzhou",
+"province": "Jiangsu",
+"country": "China"
+},
+"fabric_name": "Crisp Silk-Cotton Satin",
+"fabric_name_zh": "挺括丝棉缎",
+"composition": [
+{
+"fiber": "silk",
+"percentage": 65
+},
+{
+"fiber": "cotton",
+"percentage": 35
+}
+],
+"construction": "satin",
+"weight_gsm": 175,
+"width_cm": 140,
+"colors_available": [
+{
+"name": "moon white",
+"in_stock": true,
+"moq_meters": 70
+},
+{
+"name": "black tea",
+"in_stock": true,
+"moq_meters": 70
+},
+{
+"name": "antique gold",
+"in_stock": false,
+"moq_meters": 180,
+"note": "lab dip required before bulk"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Shanghai",
+"price_breaks": [
+{
+"min_meters": 70,
+"price_per_meter": 5.25
+},
+{
+"min_meters": 300,
+"price_per_meter": 4.65
+},
+{
+"min_meters": 700,
+"price_per_meter": 4.05
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 9,
+"made_to_order_colors": 27
+},
+"sustainability": {
+"certifications": [
+{
+"name": "OEKO-TEX Standard 100",
+"cert_number": "JS662185",
+"expiry": "2026-10-28"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 1.9,
+"weft": 1.5
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 1
+},
+"colorfastness_rating": 4.5
+},
+"samples": {
+"available": true,
+"cost_usd": 19,
+"lead_time_days": 6
+},
+"last_updated": "2026-05-17",
+"responsiveness": "medium, good written Mandarin but slow on weekends"
+},
+{
+"supplier_id": "GZ-007",
+"company_name": "Haizhu Contemporary Silk Mill",
+"company_name_zh": "海珠当代丝绸有限公司",
+"location": {
+"city": "Guangzhou",
+"province": "Guangdong",
+"country": "China"
+},
+"fabric_name": "Silk-Cotton Double Satin",
+"fabric_name_zh": "丝棉双面缎",
+"composition": [
+{
+"fiber": "silk",
+"percentage": 58
+},
+{
+"fiber": "cotton",
+"percentage": 42
+}
+],
+"construction": "satin",
+"weight_gsm": 195,
+"width_cm": 142,
+"colors_available": [
+{
+"name": "pearl grey",
+"in_stock": true,
+"moq_meters": 90
+},
+{
+"name": "lacquer black",
+"in_stock": true,
+"moq_meters": 90
+},
+{
+"name": "orchid purple",
+"in_stock": false,
+"moq_meters": 200,
+"note": "custom dye order"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Guangzhou",
+"price_breaks": [
+{
+"min_meters": 90,
+"price_per_meter": 5.1
+},
+{
+"min_meters": 350,
+"price_per_meter": 4.5
+},
+{
+"min_meters": 900,
+"price_per_meter": 3.95
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 10,
+"made_to_order_colors": 29
+},
+"sustainability": {
+"certifications": [
+{
+"name": "OEKO-TEX Standard 100",
+"cert_number": "GZ551802",
+"expiry": "2027-02-06"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 2,
+"weft": 1.7
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 1
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 22,
+"lead_time_days": 7
+},
+"last_updated": "2026-06-01",
+"responsiveness": "fast, comfortable discussing export details in Mandarin"
+},
+{
+"supplier_id": "SZ-008",
+"company_name": "Gusu Pattern Jacquard Works",
+"company_name_zh": "姑苏纹样提花织造有限公司",
+"location": {
+"city": "Suzhou",
+"province": "Jiangsu",
+"country": "China"
+},
+"fabric_name": "Cloud Motif Silk Brocade",
+"fabric_name_zh": "云纹丝锦缎",
+"composition": [
+{
+"fiber": "silk",
+"percentage": 55
+},
+{
+"fiber": "polyester",
+"percentage": 45
+}
+],
+"construction": "brocade",
+"weight_gsm": 245,
+"width_cm": 145,
+"colors_available": [
+{
+"name": "antique gold",
+"in_stock": true,
+"moq_meters": 80
+},
+{
+"name": "deep jade",
+"in_stock": true,
+"moq_meters": 80
+},
+{
+"name": "wine red",
+"in_stock": false,
+"moq_meters": 200,
+"note": "loom setup required"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Shanghai",
+"price_breaks": [
+{
+"min_meters": 80,
+"price_per_meter": 6.8
+},
+{
+"min_meters": 300,
+"price_per_meter": 5.95
+},
+{
+"min_meters": 800,
+"price_per_meter": 5.25
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 12,
+"made_to_order_colors": 35
+},
+"sustainability": {
+"certifications": [
+{
+"name": "OEKO-TEX Standard 100",
+"cert_number": "JS770145",
+"expiry": "2027-04-11"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 1.5,
+"weft": 1.2
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 0
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 24,
+"lead_time_days": 8
+},
+"last_updated": "2026-05-26",
+"responsiveness": "medium, pattern archive available on request"
+},
+{
+"supplier_id": "HZ-009",
+"company_name": "Liangzhu Jacquard Textile Co.",
+"company_name_zh": "良渚提花纺织有限公司",
+"location": {
+"city": "Hangzhou",
+"province": "Zhejiang",
+"country": "China"
+},
+"fabric_name": "Bamboo Shadow Jacquard",
+"fabric_name_zh": "竹影提花布",
+"composition": [
+{
+"fiber": "viscose",
+"percentage": 62
+},
+{
+"fiber": "polyester",
+"percentage": 38
+}
+],
+"construction": "jacquard",
+"weight_gsm": 210,
+"width_cm": 150,
+"colors_available": [
+{
+"name": "sage green",
+"in_stock": true,
+"moq_meters": 100
+},
+{
+"name": "mist grey",
+"in_stock": true,
+"moq_meters": 100
+},
+{
+"name": "charcoal",
+"in_stock": true,
+"moq_meters": 120
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Ningbo",
+"price_breaks": [
+{
+"min_meters": 100,
+"price_per_meter": 4.4
+},
+{
+"min_meters": 400,
+"price_per_meter": 3.85
+},
+{
+"min_meters": 1000,
+"price_per_meter": 3.35
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 10,
+"made_to_order_colors": 30
+},
+"sustainability": {
+"certifications": [
+{
+"name": "OEKO-TEX Standard 100",
+"cert_number": "HZ552610",
+"expiry": "2026-09-20"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 2.2,
+"weft": 1.8
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 1
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 15,
+"lead_time_days": 6
+},
+"last_updated": "2026-06-04",
+"responsiveness": "fast, clear MOQ negotiation"
+},
+{
+"supplier_id": "GZ-010",
+"company_name": "Foshan Lianhua Brocade Mill",
+"company_name_zh": "佛山莲华锦缎织造有限公司",
+"location": {
+"city": "Foshan",
+"province": "Guangdong",
+"country": "China"
+},
+"fabric_name": "Lotus Roundel Brocade",
+"fabric_name_zh": "莲花团纹锦缎",
+"composition": [
+{
+"fiber": "polyester",
+"percentage": 70
+},
+{
+"fiber": "viscose",
+"percentage": 30
+}
+],
+"construction": "brocade",
+"weight_gsm": 265,
+"width_cm": 148,
+"colors_available": [
+{
+"name": "temple red",
+"in_stock": true,
+"moq_meters": 120
+},
+{
+"name": "bronze gold",
+"in_stock": true,
+"moq_meters": 120
+},
+{
+"name": "midnight blue",
+"in_stock": false,
+"moq_meters": 300,
+"note": "new warp color required"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Guangzhou",
+"price_breaks": [
+{
+"min_meters": 120,
+"price_per_meter": 3.9
+},
+{
+"min_meters": 500,
+"price_per_meter": 3.35
+},
+{
+"min_meters": 1200,
+"price_per_meter": 2.95
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 13,
+"made_to_order_colors": 36
+},
+"sustainability": {
+"certifications": [
+{
+"name": "GRS",
+"cert_number": "GRS-CN-61084",
+"expiry": "2026-08-14"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 1.4,
+"weft": 1.1
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 0
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 13,
+"lead_time_days": 7
+},
+"last_updated": "2026-05-22",
+"responsiveness": "medium, prefers WeChat follow-up for custom colors"
+},
+{
+"supplier_id": "SZ-011",
+"company_name": "Wujiang Ornate Weaving Co.",
+"company_name_zh": "吴江锦绣织造有限公司",
+"location": {
+"city": "Suzhou",
+"province": "Jiangsu",
+"country": "China"
+},
+"fabric_name": "Peony Relief Jacquard",
+"fabric_name_zh": "牡丹浮雕提花布",
+"composition": [
+{
+"fiber": "polyester",
+"percentage": 58
+},
+{
+"fiber": "cotton",
+"percentage": 42
+}
+],
+"construction": "jacquard",
+"weight_gsm": 235,
+"width_cm": 150,
+"colors_available": [
+{
+"name": "peony pink",
+"in_stock": true,
+"moq_meters": 100
+},
+{
+"name": "ivory gold",
+"in_stock": true,
+"moq_meters": 100
+},
+{
+"name": "ink green",
+"in_stock": false,
+"moq_meters": 250,
+"note": "pattern recolor required"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Shanghai",
+"price_breaks": [
+{
+"min_meters": 100,
+"price_per_meter": 4.75
+},
+{
+"min_meters": 400,
+"price_per_meter": 4.1
+},
+{
+"min_meters": 900,
+"price_per_meter": 3.65
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 11,
+"made_to_order_colors": 34
+},
+"sustainability": {
+"certifications": [
+{
+"name": "OEKO-TEX Standard 100",
+"cert_number": "JS204918",
+"expiry": "2026-12-01"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 2.1,
+"weft": 1.7
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 1
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 18,
+"lead_time_days": 7
+},
+"last_updated": "2026-05-18",
+"responsiveness": "fast, sends close-up weave photos before sampling"
+},
+{
+"supplier_id": "HZ-012",
+"company_name": "Qiantang Decorative Textile Ltd.",
+"company_name_zh": "钱塘装饰提花面料有限公司",
+"location": {
+"city": "Hangzhou",
+"province": "Zhejiang",
+"country": "China"
+},
+"fabric_name": "Geometric Window Jacquard",
+"fabric_name_zh": "窗棂几何提花布",
+"composition": [
+{
+"fiber": "cotton",
+"percentage": 52
+},
+{
+"fiber": "polyester",
+"percentage": 48
+}
+],
+"construction": "jacquard",
+"weight_gsm": 225,
+"width_cm": 152,
+"colors_available": [
+{
+"name": "stone beige",
+"in_stock": true,
+"moq_meters": 150
+},
+{
+"name": "seal brown",
+"in_stock": true,
+"moq_meters": 150
+},
+{
+"name": "cloud blue",
+"in_stock": true,
+"moq_meters": 150
+},
+{
+"name": "persimmon",
+"in_stock": false,
+"moq_meters": 350,
+"note": "minimum one beam"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Ningbo",
+"price_breaks": [
+{
+"min_meters": 150,
+"price_per_meter": 3.6
+},
+{
+"min_meters": 600,
+"price_per_meter": 3.15
+},
+{
+"min_meters": 1500,
+"price_per_meter": 2.75
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 9,
+"made_to_order_colors": 31
+},
+"sustainability": {
+"certifications": [
+{
+"name": "BCI",
+"cert_number": "BCI-ZJ-30052",
+"expiry": "2026-10-17"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": null,
+"stretch_pct": {
+"warp": 0,
+"weft": 0
+},
+"colorfastness_rating": null
+},
+"samples": {
+"available": true,
+"cost_usd": 14,
+"lead_time_days": 6
+},
+"last_updated": "2026-04-26",
+"responsiveness": "medium, production details usually require a second follow-up"
+},
+{
+"supplier_id": "GZ-013",
+"company_name": "Nansha Modern Brocade Co.",
+"company_name_zh": "南沙新锦缎有限公司",
+"location": {
+"city": "Guangzhou",
+"province": "Guangdong",
+"country": "China"
+},
+"fabric_name": "Dragon Scale Micro Brocade",
+"fabric_name_zh": "龙鳞小纹锦缎",
+"composition": [
+{
+"fiber": "polyester",
+"percentage": 82
+},
+{
+"fiber": "metallic yarn",
+"percentage": 18
+}
+],
+"construction": "brocade",
+"weight_gsm": 255,
+"width_cm": 145,
+"colors_available": [
+{
+"name": "black gold",
+"in_stock": true,
+"moq_meters": 100
+},
+{
+"name": "dark emerald",
+"in_stock": true,
+"moq_meters": 100
+},
+{
+"name": "silver smoke",
+"in_stock": false,
+"moq_meters": 280,
+"note": "metallic yarn procurement required"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Guangzhou",
+"price_breaks": [
+{
+"min_meters": 100,
+"price_per_meter": 4.25
+},
+{
+"min_meters": 500,
+"price_per_meter": 3.7
+},
+{
+"min_meters": 1200,
+"price_per_meter": 3.25
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 12,
+"made_to_order_colors": 38
+},
+"sustainability": {
+"certifications": [
+{
+"name": "GRS",
+"cert_number": "GRS-GD-90211",
+"expiry": "2027-01-30"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 1.3,
+"weft": 1
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 0
+},
+"colorfastness_rating": 3.5
+},
+"samples": {
+"available": true,
+"cost_usd": 16,
+"lead_time_days": 8
+},
+"last_updated": "2026-06-06",
+"responsiveness": "fast, price quotes are detailed"
+},
+{
+"supplier_id": "SZ-014",
+"company_name": "Shengze Pattern House Textile Co.",
+"company_name_zh": "盛泽纹样纺织有限公司",
+"location": {
+"city": "Suzhou",
+"province": "Jiangsu",
+"country": "China"
+},
+"fabric_name": "Plum Blossom Jacquard",
+"fabric_name_zh": "梅花暗纹提花布",
+"composition": [
+{
+"fiber": "viscose",
+"percentage": 48
+},
+{
+"fiber": "cotton",
+"percentage": 32
+},
+{
+"fiber": "polyester",
+"percentage": 20
+}
+],
+"construction": "jacquard",
+"weight_gsm": 195,
+"width_cm": 150,
+"colors_available": [
+{
+"name": "winter white",
+"in_stock": true,
+"moq_meters": 120
+},
+{
+"name": "plum purple",
+"in_stock": true,
+"moq_meters": 120
+},
+{
+"name": "soft black",
+"in_stock": true,
+"moq_meters": 150
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Shanghai",
+"price_breaks": [
+{
+"min_meters": 120,
+"price_per_meter": 3.95
+},
+{
+"min_meters": 500,
+"price_per_meter": 3.4
+},
+{
+"min_meters": 1000,
+"price_per_meter": 3
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 10,
+"made_to_order_colors": 28
+},
+"sustainability": {
+"certifications": [
+{
+"name": "OEKO-TEX Standard 100",
+"cert_number": "SH806721",
+"expiry": "2026-07-29"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 2.4,
+"weft": 2
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 1
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 15,
+"lead_time_days": 6
+},
+"last_updated": "2026-05-30",
+"responsiveness": "medium, strong on pattern development but slower on compliance documents"
+},
+{
+"supplier_id": "HZ-015",
+"company_name": "Xiaoshan Wool Cotton Textile Mill",
+"company_name_zh": "萧山棉毛纺织厂",
+"location": {
+"city": "Hangzhou",
+"province": "Zhejiang",
+"country": "China"
+},
+"fabric_name": "Heavy Cotton-Wool Twill",
+"fabric_name_zh": "重磅棉毛斜纹布",
+"composition": [
+{
+"fiber": "cotton",
+"percentage": 65
+},
+{
+"fiber": "wool",
+"percentage": 35
+}
+],
+"construction": "twill",
+"weight_gsm": 340,
+"width_cm": 150,
+"colors_available": [
+{
+"name": "ink black",
+"in_stock": true,
+"moq_meters": 100
+},
+{
+"name": "stone grey",
+"in_stock": true,
+"moq_meters": 100
+},
+{
+"name": "warm khaki",
+"in_stock": false,
+"moq_meters": 250,
+"note": "piece dye order"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Ningbo",
+"price_breaks": [
+{
+"min_meters": 100,
+"price_per_meter": 5.4
+},
+{
+"min_meters": 400,
+"price_per_meter": 4.75
+},
+{
+"min_meters": 1000,
+"price_per_meter": 4.2
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 14,
+"made_to_order_colors": 35
+},
+"sustainability": {
+"certifications": [
+{
+"name": "BCI",
+"cert_number": "BCI-ZJ-44180",
+"expiry": "2026-11-25"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 2.8,
+"weft": 2.4
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 1
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 17,
+"lead_time_days": 7
+},
+"last_updated": "2026-05-27",
+"responsiveness": "medium, mill gives practical finishing advice"
+},
+{
+"supplier_id": "SZ-016",
+"company_name": "Kunshan Structured Cloth Co.",
+"company_name_zh": "昆山挺型布业有限公司",
+"location": {
+"city": "Kunshan",
+"province": "Jiangsu",
+"country": "China"
+},
+"fabric_name": "Dense Cotton-Wool Uniform Twill",
+"fabric_name_zh": "密织棉毛制服斜纹布",
+"composition": [
+{
+"fiber": "cotton",
+"percentage": 70
+},
+{
+"fiber": "wool",
+"percentage": 30
+}
+],
+"construction": "twill",
+"weight_gsm": 380,
+"width_cm": 152,
+"colors_available": [
+{
+"name": "charcoal",
+"in_stock": true,
+"moq_meters": 120
+},
+{
+"name": "deep navy",
+"in_stock": true,
+"moq_meters": 120
+},
+{
+"name": "clay brown",
+"in_stock": true,
+"moq_meters": 150
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Shanghai",
+"price_breaks": [
+{
+"min_meters": 120,
+"price_per_meter": 5.9
+},
+{
+"min_meters": 500,
+"price_per_meter": 5.2
+},
+{
+"min_meters": 1200,
+"price_per_meter": 4.6
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 13,
+"made_to_order_colors": 32
+},
+"sustainability": {
+"certifications": [
+{
+"name": "OEKO-TEX Standard 100",
+"cert_number": "JS918034",
+"expiry": "2027-05-01"
+},
+{
+"name": "BCI",
+"cert_number": "BCI-JS-50418",
+"expiry": "2026-12-16"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 2.3,
+"weft": 2.1
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 0
+},
+"colorfastness_rating": 4.5
+},
+"samples": {
+"available": true,
+"cost_usd": 19,
+"lead_time_days": 8
+},
+"last_updated": "2026-06-05",
+"responsiveness": "fast, suitable for small brand sampling discussions"
+},
+{
+"supplier_id": "GZ-017",
+"company_name": "Zengcheng Workwear Textile Ltd.",
+"company_name_zh": "增城工装纺织有限公司",
+"location": {
+"city": "Guangzhou",
+"province": "Guangdong",
+"country": "China"
+},
+"fabric_name": "Brushed Cotton-Wool Twill",
+"fabric_name_zh": "磨毛棉毛斜纹布",
+"composition": [
+{
+"fiber": "cotton",
+"percentage": 60
+},
+{
+"fiber": "wool",
+"percentage": 40
+}
+],
+"construction": "twill",
+"weight_gsm": 360,
+"width_cm": 148,
+"colors_available": [
+{
+"name": "oat beige",
+"in_stock": true,
+"moq_meters": 150
+},
+{
+"name": "moss green",
+"in_stock": true,
+"moq_meters": 150
+},
+{
+"name": "dark rust",
+"in_stock": false,
+"moq_meters": 320,
+"note": "longer dye-lot run required"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Guangzhou",
+"price_breaks": [
+{
+"min_meters": 150,
+"price_per_meter": 5.1
+},
+{
+"min_meters": 600,
+"price_per_meter": 4.55
+},
+{
+"min_meters": 1500,
+"price_per_meter": 4.05
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 15,
+"made_to_order_colors": 45
+},
+"sustainability": {
+"certifications": [
+{
+"name": "BCI",
+"cert_number": "BCI-GD-90027",
+"expiry": "2026-09-13"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 3.2,
+"weft": 2.7
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 1
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 16,
+"lead_time_days": 7
+},
+"last_updated": "2026-05-31",
+"responsiveness": "medium, dye-house answers often arrive separately"
+},
+{
+"supplier_id": "HZ-018",
+"company_name": "Yuhang Tailoring Cloth Development Co.",
+"company_name_zh": "余杭成衣面料开发有限公司",
+"location": {
+"city": "Hangzhou",
+"province": "Zhejiang",
+"country": "China"
+},
+"fabric_name": "Soft Drape Cotton-Wool Twill",
+"fabric_name_zh": "柔垂棉毛斜纹布",
+"composition": [
+{
+"fiber": "cotton",
+"percentage": 55
+},
+{
+"fiber": "wool",
+"percentage": 45
+}
+],
+"construction": "twill",
+"weight_gsm": 315,
+"width_cm": 150,
+"colors_available": [
+{
+"name": "warm grey",
+"in_stock": true,
+"moq_meters": 100
+},
+{
+"name": "tea brown",
+"in_stock": true,
+"moq_meters": 100
+},
+{
+"name": "washed black",
+"in_stock": false,
+"moq_meters": 250,
+"note": "finishing trial required"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Ningbo",
+"price_breaks": [
+{
+"min_meters": 100,
+"price_per_meter": 6.2
+},
+{
+"min_meters": 400,
+"price_per_meter": 5.55
+},
+{
+"min_meters": 900,
+"price_per_meter": 4.95
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 12,
+"made_to_order_colors": 34
+},
+"sustainability": {
+"certifications": [
+{
+"name": "OEKO-TEX Standard 100",
+"cert_number": "HZ701332",
+"expiry": "2027-02-19"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 2.7,
+"weft": 2.3
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 2
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 20,
+"lead_time_days": 6
+},
+"last_updated": "2026-06-02",
+"responsiveness": "fast, good at explaining hand-feel tradeoffs"
+},
+{
+"supplier_id": "SZ-019",
+"company_name": "Changshu Wool Cotton Weaving Co.",
+"company_name_zh": "常熟棉毛织造有限公司",
+"location": {
+"city": "Changshu",
+"province": "Jiangsu",
+"country": "China"
+},
+"fabric_name": "Compact Cotton-Wool Gabardine Twill",
+"fabric_name_zh": "紧密棉毛华达呢斜纹布",
+"composition": [
+{
+"fiber": "cotton",
+"percentage": 68
+},
+{
+"fiber": "wool",
+"percentage": 32
+}
+],
+"construction": "twill",
+"weight_gsm": 330,
+"width_cm": 150,
+"colors_available": [
+{
+"name": "deep olive",
+"in_stock": true,
+"moq_meters": 120
+},
+{
+"name": "black sesame",
+"in_stock": true,
+"moq_meters": 120
+},
+{
+"name": "sand beige",
+"in_stock": true,
+"moq_meters": 150
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Shanghai",
+"price_breaks": [
+{
+"min_meters": 120,
+"price_per_meter": 5.65
+},
+{
+"min_meters": 500,
+"price_per_meter": 4.95
+},
+{
+"min_meters": 1200,
+"price_per_meter": 4.4
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 14,
+"made_to_order_colors": 33
+},
+"sustainability": {
+"certifications": [
+{
+"name": "BCI",
+"cert_number": "BCI-JS-76003",
+"expiry": "2026-10-05"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 2.5,
+"weft": 2.2
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 1
+},
+"colorfastness_rating": 4.5
+},
+"samples": {
+"available": true,
+"cost_usd": 18,
+"lead_time_days": 8
+},
+"last_updated": "2026-05-25",
+"responsiveness": "medium, sample room can be slow during peak season"
+},
+{
+"supplier_id": "GZ-020",
+"company_name": "Shunde Heritage Twill Mill",
+"company_name_zh": "顺德承艺斜纹布业有限公司",
+"location": {
+"city": "Foshan",
+"province": "Guangdong",
+"country": "China"
+},
+"fabric_name": "Wax-Finish Cotton-Wool Twill",
+"fabric_name_zh": "蜡感棉毛斜纹布",
+"composition": [
+{
+"fiber": "cotton",
+"percentage": 72
+},
+{
+"fiber": "wool",
+"percentage": 28
+}
+],
+"construction": "twill",
+"weight_gsm": 390,
+"width_cm": 148,
+"colors_available": [
+{
+"name": "lacquer black",
+"in_stock": true,
+"moq_meters": 150
+},
+{
+"name": "deep chestnut",
+"in_stock": true,
+"moq_meters": 150
+},
+{
+"name": "muted jade",
+"in_stock": false,
+"moq_meters": 300,
+"note": "coating shade approval required"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Guangzhou",
+"price_breaks": [
+{
+"min_meters": 150,
+"price_per_meter": 6.4
+},
+{
+"min_meters": 600,
+"price_per_meter": 5.75
+},
+{
+"min_meters": 1500,
+"price_per_meter": 5.1
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 16,
+"made_to_order_colors": 40
+},
+"sustainability": {
+"certifications": [
+{
+"name": "OEKO-TEX Standard 100",
+"cert_number": "GD331284",
+"expiry": "2027-01-11"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 2.9,
+"weft": 2.5
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 0
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 21,
+"lead_time_days": 9
+},
+"last_updated": "2026-05-16",
+"responsiveness": "medium, finishing details require technical manager approval"
+},
+{
+"supplier_id": "HZ-021",
+"company_name": "Tongxiang Tailoring Textile Co.",
+"company_name_zh": "桐乡成衣面料有限公司",
+"location": {
+"city": "Tongxiang",
+"province": "Zhejiang",
+"country": "China"
+},
+"fabric_name": "Melange Cotton-Wool Twill",
+"fabric_name_zh": "花灰棉毛斜纹布",
+"composition": [
+{
+"fiber": "cotton",
+"percentage": 62
+},
+{
+"fiber": "wool",
+"percentage": 38
+}
+],
+"construction": "twill",
+"weight_gsm": 355,
+"width_cm": 150,
+"colors_available": [
+{
+"name": "heather charcoal",
+"in_stock": true,
+"moq_meters": 100
+},
+{
+"name": "heather oatmeal",
+"in_stock": true,
+"moq_meters": 100
+},
+{
+"name": "dark pine",
+"in_stock": false,
+"moq_meters": 280,
+"note": "yarn dye minimum required"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Ningbo",
+"price_breaks": [
+{
+"min_meters": 100,
+"price_per_meter": 5.75
+},
+{
+"min_meters": 500,
+"price_per_meter": 5.05
+},
+{
+"min_meters": 1000,
+"price_per_meter": 4.55
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 13,
+"made_to_order_colors": 37
+},
+"sustainability": {
+"certifications": [
+{
+"name": "BCI",
+"cert_number": "BCI-ZJ-61279",
+"expiry": "2026-11-08"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 2.6,
+"weft": 2.4
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 1
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 18,
+"lead_time_days": 7
+},
+"last_updated": "2026-06-07",
+"responsiveness": "fast, sample cards are well labeled"
+},
+{
+"supplier_id": "HZ-022",
+"company_name": "Haining Sheer Textile Co.",
+"company_name_zh": "海宁轻纱纺织有限公司",
+"location": {
+"city": "Haining",
+"province": "Zhejiang",
+"country": "China"
+},
+"fabric_name": "Structured Silk Organza",
+"fabric_name_zh": "挺括真丝欧根纱",
+"composition": [
+{
+"fiber": "silk",
+"percentage": 100
+}
+],
+"construction": "organza",
+"weight_gsm": 36,
+"width_cm": 135,
+"colors_available": [
+{
+"name": "clear ivory",
+"in_stock": true,
+"moq_meters": 50
+},
+{
+"name": "pale jade",
+"in_stock": true,
+"moq_meters": 50
+},
+{
+"name": "smoke black",
+"in_stock": false,
+"moq_meters": 120,
+"note": "custom dye order"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Shanghai",
+"price_breaks": [
+{
+"min_meters": 50,
+"price_per_meter": 7.8
+},
+{
+"min_meters": 200,
+"price_per_meter": 6.9
+},
+{
+"min_meters": 500,
+"price_per_meter": 6.25
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 8,
+"made_to_order_colors": 24
+},
+"sustainability": {
+"certifications": [
+{
+"name": "OEKO-TEX Standard 100",
+"cert_number": "HZ118270",
+"expiry": "2026-12-22"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 1.6,
+"weft": 1.3
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 0
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 20,
+"lead_time_days": 5
+},
+"last_updated": "2026-06-09",
+"responsiveness": "fast, careful with transparency and hand-feel descriptions"
+},
+{
+"supplier_id": "SZ-023",
+"company_name": "Suzhou Mist Georgette Mill",
+"company_name_zh": "苏州雾纱乔其纱有限公司",
+"location": {
+"city": "Suzhou",
+"province": "Jiangsu",
+"country": "China"
+},
+"fabric_name": "Silk-Viscose Georgette",
+"fabric_name_zh": "丝粘乔其纱",
+"composition": [
+{
+"fiber": "silk",
+"percentage": 35
+},
+{
+"fiber": "viscose",
+"percentage": 65
+}
+],
+"construction": "georgette",
+"weight_gsm": 72,
+"width_cm": 140,
+"colors_available": [
+{
+"name": "mist grey",
+"in_stock": true,
+"moq_meters": 80
+},
+{
+"name": "lotus root pink",
+"in_stock": true,
+"moq_meters": 80
+},
+{
+"name": "deep plum",
+"in_stock": false,
+"moq_meters": 180,
+"note": "lab dip required"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Shanghai",
+"price_breaks": [
+{
+"min_meters": 80,
+"price_per_meter": 4.7
+},
+{
+"min_meters": 300,
+"price_per_meter": 4.05
+},
+{
+"min_meters": 800,
+"price_per_meter": 3.55
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 9,
+"made_to_order_colors": 26
+},
+"sustainability": {
+"certifications": [
+{
+"name": "OEKO-TEX Standard 100",
+"cert_number": "JS377612",
+"expiry": "2027-03-03"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 2.4,
+"weft": 2
+},
+"stretch_pct": {
+"warp": 1,
+"weft": 2
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 14,
+"lead_time_days": 6
+},
+"last_updated": "2026-05-28",
+"responsiveness": "medium, fabric hand samples arrive reliably"
+},
+{
+"supplier_id": "GZ-024",
+"company_name": "Haizhu Organza & Fashion Fabrics Co.",
+"company_name_zh": "海珠欧根纱时装面料有限公司",
+"location": {
+"city": "Guangzhou",
+"province": "Guangdong",
+"country": "China"
+},
+"fabric_name": "Polyester Organza with Crisp Finish",
+"fabric_name_zh": "挺感涤纶欧根纱",
+"composition": [
+{
+"fiber": "polyester",
+"percentage": 100
+}
+],
+"construction": "organza",
+"weight_gsm": 48,
+"width_cm": 150,
+"colors_available": [
+{
+"name": "white",
+"in_stock": true,
+"moq_meters": 100
+},
+{
+"name": "ink black",
+"in_stock": true,
+"moq_meters": 100
+},
+{
+"name": "vermillion",
+"in_stock": true,
+"moq_meters": 150
+},
+{
+"name": "pale gold",
+"in_stock": false,
+"moq_meters": 300,
+"note": "custom dye with finishing confirmation"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Guangzhou",
+"price_breaks": [
+{
+"min_meters": 100,
+"price_per_meter": 1.65
+},
+{
+"min_meters": 500,
+"price_per_meter": 1.35
+},
+{
+"min_meters": 1500,
+"price_per_meter": 1.12
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 7,
+"made_to_order_colors": 22
+},
+"sustainability": {
+"certifications": [
+{
+"name": "GRS",
+"cert_number": "GRS-GD-80176",
+"expiry": "2026-08-08"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 1.2,
+"weft": 1
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 0
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 8,
+"lead_time_days": 4
+},
+"last_updated": "2026-06-01",
+"responsiveness": "fast, good for low MOQ prototype sourcing"
+},
+{
+"supplier_id": "HZ-025",
+"company_name": "Tonglu Sheer Silk Textile Ltd.",
+"company_name_zh": "桐庐真丝轻纱有限公司",
+"location": {
+"city": "Hangzhou",
+"province": "Zhejiang",
+"country": "China"
+},
+"fabric_name": "Silk Georgette Crepe",
+"fabric_name_zh": "真丝乔其绉",
+"composition": [
+{
+"fiber": "silk",
+"percentage": 100
+}
+],
+"construction": "georgette",
+"weight_gsm": 58,
+"width_cm": 136,
+"colors_available": [
+{
+"name": "warm cream",
+"in_stock": true,
+"moq_meters": 60
+},
+{
+"name": "soft celadon",
+"in_stock": true,
+"moq_meters": 60
+},
+{
+"name": "mulberry",
+"in_stock": false,
+"moq_meters": 150,
+"note": "lab dip approval required"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Shanghai",
+"price_breaks": [
+{
+"min_meters": 60,
+"price_per_meter": 6.95
+},
+{
+"min_meters": 250,
+"price_per_meter": 6.2
+},
+{
+"min_meters": 600,
+"price_per_meter": 5.55
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 9,
+"made_to_order_colors": 27
+},
+"sustainability": {
+"certifications": [],
+"evidence_documents_available": false
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 2.7,
+"weft": 2.3
+},
+"stretch_pct": {
+"warp": 1,
+"weft": 2
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 18,
+"lead_time_days": 5
+},
+"last_updated": "2026-05-19",
+"responsiveness": "medium, sample swatches are quick but compliance documents are limited"
+},
+{
+"supplier_id": "SZ-026",
+"company_name": "Wujiang Light Weave Organza Co.",
+"company_name_zh": "吴江轻织欧根纱有限公司",
+"location": {
+"city": "Suzhou",
+"province": "Jiangsu",
+"country": "China"
+},
+"fabric_name": "Nylon-Silk Blended Organza",
+"fabric_name_zh": "锦丝混纺欧根纱",
+"composition": [
+{
+"fiber": "nylon",
+"percentage": 65
+},
+{
+"fiber": "silk",
+"percentage": 35
+}
+],
+"construction": "organza",
+"weight_gsm": 42,
+"width_cm": 140,
+"colors_available": [
+{
+"name": "cloud white",
+"in_stock": true,
+"moq_meters": 80
+},
+{
+"name": "pale smoke",
+"in_stock": true,
+"moq_meters": 80
+},
+{
+"name": "tea rose",
+"in_stock": false,
+"moq_meters": 180,
+"note": "custom dye order"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Shanghai",
+"price_breaks": [
+{
+"min_meters": 80,
+"price_per_meter": 3.85
+},
+{
+"min_meters": 350,
+"price_per_meter": 3.3
+},
+{
+"min_meters": 900,
+"price_per_meter": 2.95
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 8,
+"made_to_order_colors": 24
+},
+"sustainability": {
+"certifications": [
+{
+"name": "OEKO-TEX Standard 100",
+"cert_number": "JS441902",
+"expiry": "2026-09-26"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 1.8,
+"weft": 1.5
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 0
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 13,
+"lead_time_days": 6
+},
+"last_updated": "2026-06-06",
+"responsiveness": "fast, clear about stiffness and transparency"
+},
+{
+"supplier_id": "GZ-027",
+"company_name": "Panyu Soft Georgette Textile Co.",
+"company_name_zh": "番禺柔纱乔其有限公司",
+"location": {
+"city": "Guangzhou",
+"province": "Guangdong",
+"country": "China"
+},
+"fabric_name": "Recycled Polyester Georgette",
+"fabric_name_zh": "再生涤纶乔其纱",
+"composition": [
+{
+"fiber": "recycled polyester",
+"percentage": 100
+}
+],
+"construction": "georgette",
+"weight_gsm": 82,
+"width_cm": 150,
+"colors_available": [
+{
+"name": "ivory",
+"in_stock": true,
+"moq_meters": 150
+},
+{
+"name": "charcoal",
+"in_stock": true,
+"moq_meters": 150
+},
+{
+"name": "cinnabar red",
+"in_stock": false,
+"moq_meters": 350,
+"note": "disperse dye lot required"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Guangzhou",
+"price_breaks": [
+{
+"min_meters": 150,
+"price_per_meter": 1.95
+},
+{
+"min_meters": 600,
+"price_per_meter": 1.62
+},
+{
+"min_meters": 1800,
+"price_per_meter": 1.38
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 7,
+"made_to_order_colors": 25
+},
+"sustainability": {
+"certifications": [
+{
+"name": "GRS",
+"cert_number": "GRS-GD-45192",
+"expiry": "2027-04-05"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 1.4,
+"weft": 1.1
+},
+"stretch_pct": {
+"warp": 1,
+"weft": 2
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 9,
+"lead_time_days": 4
+},
+"last_updated": "2026-05-24",
+"responsiveness": "fast, export documents are organized"
+},
+{
+"supplier_id": "HZ-028",
+"company_name": "Deqing Layered Sheer Fabric Co.",
+"company_name_zh": "德清叠纱面料有限公司",
+"location": {
+"city": "Huzhou",
+"province": "Zhejiang",
+"country": "China"
+},
+"fabric_name": "Stiff Double Organza",
+"fabric_name_zh": "双层挺括欧根纱",
+"composition": [
+{
+"fiber": "polyester",
+"percentage": 78
+},
+{
+"fiber": "nylon",
+"percentage": 22
+}
+],
+"construction": "organza",
+"weight_gsm": 68,
+"width_cm": 150,
+"colors_available": [
+{
+"name": "porcelain white",
+"in_stock": true,
+"moq_meters": 120
+},
+{
+"name": "shadow grey",
+"in_stock": true,
+"moq_meters": 120
+},
+{
+"name": "ink blue",
+"in_stock": false,
+"moq_meters": 300,
+"note": "double-layer shade matching required"
+}
+],
+"price": {
+"currency": "USD",
+"incoterm": "FOB Ningbo",
+"price_breaks": [
+{
+"min_meters": 120,
+"price_per_meter": 2.45
+},
+{
+"min_meters": 500,
+"price_per_meter": 2.05
+},
+{
+"min_meters": 1500,
+"price_per_meter": 1.78
+}
+]
+},
+"lead_time_days": {
+"in_stock_colors": 10,
+"made_to_order_colors": 29
+},
+"sustainability": {
+"certifications": [
+{
+"name": "OEKO-TEX Standard 100",
+"cert_number": "ZJ830271",
+"expiry": "2026-10-10"
+}
+],
+"evidence_documents_available": true
+},
+"performance": {
+"shrinkage_pct": {
+"warp": 1.1,
+"weft": 0.9
+},
+"stretch_pct": {
+"warp": 0,
+"weft": 0
+},
+"colorfastness_rating": 4
+},
+"samples": {
+"available": true,
+"cost_usd": 11,
+"lead_time_days": 5
+},
+"last_updated": "2026-06-08",
+"responsiveness": "medium, useful for structured silhouette development"
+}
+]
